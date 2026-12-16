@@ -29,14 +29,12 @@ I build React front ends, Node.js and Python APIs, mobile apps and LLM pipelines
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ZahidHasan7/RoadGaurdian-AI-"><img src="assets/roadguardian.jpg" width="100%" alt="RoadGuardian AI home page"></a>
       <h3><a href="https://github.com/ZahidHasan7/RoadGaurdian-AI-">RoadGuardian AI</a></h3>
       <p>Multi-agent emergency coordinator with first-aid guidance, live updates and simple rules as a backup when the LLM is unreachable.</p>
       <p><sub>FastAPI · LangGraph · React · WebSockets</sub></p>
       <p><a href="https://road-guardian-chi.vercel.app/">Live demo</a>&nbsp;· <a href="https://youtu.be/C4Conw7FjcM">Video</a>&nbsp;· <a href="https://github.com/ZahidHasan7/RoadGaurdian-AI-">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ZahidHasan7/The-arXiv-Research-Agent"><img src="assets/arxiv-agent.png" width="100%" alt="The four labels the agent gives its sources: grounded, partial, in tension and unused"></a>
       <h3><a href="https://github.com/ZahidHasan7/The-arXiv-Research-Agent">arXiv Research Agent</a></h3>
       <p>Answers questions from arXiv papers, checks every citation and declines when the evidence is missing. Has unit tests and a one-command Docker setup.</p>
       <p><sub>FastAPI · ChromaDB · Gemini · Docker</sub></p>
@@ -45,14 +43,12 @@ I build React front ends, Node.js and Python APIs, mobile apps and LLM pipelines
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ZahidHasan7/Psycare"><img src="assets/psycare.jpg" width="100%" alt="PsyCare home page"></a>
       <h3><a href="https://github.com/ZahidHasan7/Psycare">PsyCare</a></h3>
       <p>Team-built telehealth platform. I built sign-in for doctors and patients, appointments, stories and comments, and the payment result screens.</p>
       <p><sub>React · Express · MongoDB · Socket.io</sub></p>
       <p><a href="https://github.com/ZahidHasan7/Psycare">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ZahidHasan7/MessEase-A_mess_management_system"><img src="assets/messease.jpg" width="100%" alt="MessEase home page"></a>
       <h3><a href="https://github.com/ZahidHasan7/MessEase-A_mess_management_system">MessEase</a></h3>
       <p>Hostel meal, expense and settlement management with role-based access.</p>
       <p><sub>React · Node.js · MongoDB</sub></p>
