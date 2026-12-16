@@ -1,10 +1,17 @@
-# M. M. Zahid Hasan
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="M. M. Zahid Hasan, software engineer. Full-stack products and AI systems.">
+</picture>
 
-**Software engineer building full-stack products and AI systems. I also research how to make AI reliable.**
+<p align="center">
+  <a href="https://zahidhasan7.netlify.app"><b>AI engineering portfolio</b></a>&nbsp; ·
+  <a href="https://zahid7.netlify.app"><b>Full-stack portfolio</b></a>&nbsp; ·
+  <a href="https://zahid7-academic.netlify.app"><b>Academic site</b></a>&nbsp; ·
+  <a href="https://www.linkedin.com/in/zahid-hasan-0175b7238"><b>LinkedIn</b></a>&nbsp; ·
+  <a href="mailto:m.m.zahidhasan7@gmail.com"><b>Email</b></a>
+</p>
 
-I work across React front ends, Node.js and Python APIs, mobile apps and LLM pipelines. My projects handle the awkward cases too: an emergency app that still works when its LLM is unreachable, and a research assistant that declines when its sources don't support an answer.
-
-[AI engineering portfolio](https://zahidhasan7.netlify.app) &nbsp;|&nbsp; [Full-stack portfolio](https://zahid7.netlify.app) &nbsp;|&nbsp; [Academic site](https://zahid7-academic.netlify.app) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/zahid-hasan-0175b7238) &nbsp;|&nbsp; [Email](mailto:m.m.zahidhasan7@gmail.com)
+I build React front ends, Node.js and Python APIs, mobile apps and LLM pipelines, and I research how to make AI reliable. My projects handle the awkward cases too: an emergency app that still works when its LLM is unreachable, and a research assistant that declines when its sources don't support an answer.
 
 ## Experience
 
@@ -19,20 +26,50 @@ I work across React front ends, Node.js and Python APIs, mobile apps and LLM pip
 
 ## Featured projects
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [RoadGuardian AI](https://github.com/ZahidHasan7/RoadGaurdian-AI-) ([live](https://road-guardian-chi.vercel.app/), [video](https://youtu.be/C4Conw7FjcM)) | Multi-agent emergency coordinator with first-aid guidance, live updates and simple rules as a backup when the LLM is unreachable | FastAPI, LangGraph, React, WebSockets |
-| [arXiv Research Agent](https://github.com/ZahidHasan7/The-arXiv-Research-Agent) | Answers questions from arXiv papers, checks every citation and declines when the evidence is missing. Has unit tests and a one-command Docker setup | FastAPI, ChromaDB, Gemini, Docker |
-| [PsyCare](https://github.com/ZahidHasan7/Psycare) | Team-built telehealth platform. I built sign-in for doctors and patients, appointments, stories and comments, and the payment result screens | React, Express, MongoDB, Socket.io |
-| [MessEase](https://github.com/ZahidHasan7/MessEase-A_mess_management_system) ([live](https://mess-easy.vercel.app/)) | Hostel meal, expense and settlement management with role-based access | React, Node.js, MongoDB |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ZahidHasan7/RoadGaurdian-AI-"><img src="assets/roadguardian.jpg" width="100%" alt="RoadGuardian AI home page"></a>
+      <h3><a href="https://github.com/ZahidHasan7/RoadGaurdian-AI-">RoadGuardian AI</a></h3>
+      <p>Multi-agent emergency coordinator with first-aid guidance, live updates and simple rules as a backup when the LLM is unreachable.</p>
+      <p><sub>FastAPI · LangGraph · React · WebSockets</sub></p>
+      <p><a href="https://road-guardian-chi.vercel.app/">Live demo</a>&nbsp;· <a href="https://youtu.be/C4Conw7FjcM">Video</a>&nbsp;· <a href="https://github.com/ZahidHasan7/RoadGaurdian-AI-">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ZahidHasan7/The-arXiv-Research-Agent"><img src="assets/arxiv-agent.png" width="100%" alt="The four labels the agent gives its sources: grounded, partial, in tension and unused"></a>
+      <h3><a href="https://github.com/ZahidHasan7/The-arXiv-Research-Agent">arXiv Research Agent</a></h3>
+      <p>Answers questions from arXiv papers, checks every citation and declines when the evidence is missing. Has unit tests and a one-command Docker setup.</p>
+      <p><sub>FastAPI · ChromaDB · Gemini · Docker</sub></p>
+      <p><a href="https://github.com/ZahidHasan7/The-arXiv-Research-Agent">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ZahidHasan7/Psycare"><img src="assets/psycare.jpg" width="100%" alt="PsyCare home page"></a>
+      <h3><a href="https://github.com/ZahidHasan7/Psycare">PsyCare</a></h3>
+      <p>Team-built telehealth platform. I built sign-in for doctors and patients, appointments, stories and comments, and the payment result screens.</p>
+      <p><sub>React · Express · MongoDB · Socket.io</sub></p>
+      <p><a href="https://github.com/ZahidHasan7/Psycare">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ZahidHasan7/MessEase-A_mess_management_system"><img src="assets/messease.jpg" width="100%" alt="MessEase home page"></a>
+      <h3><a href="https://github.com/ZahidHasan7/MessEase-A_mess_management_system">MessEase</a></h3>
+      <p>Hostel meal, expense and settlement management with role-based access.</p>
+      <p><sub>React · Node.js · MongoDB</sub></p>
+      <p><a href="https://mess-easy.vercel.app/">Live demo</a>&nbsp;· <a href="https://github.com/ZahidHasan7/MessEase-A_mess_management_system">Code</a></p>
+    </td>
+  </tr>
+</table>
 
 ## Tech stack
 
-- **Languages:** JavaScript, Python, SQL, Java, C++
-- **Frontend and mobile:** React, Next.js, Tailwind CSS, Redux Toolkit, React Native, Expo
-- **Backend and data:** Node.js, Express, FastAPI, PostgreSQL, MongoDB, MySQL
-- **AI:** LangGraph, RAG, ChromaDB, PyTorch, Hugging Face, Whisper
-- **Tools:** Git, Docker, pytest, Postman, Vercel, Netlify
+<table>
+  <tr><td><b>Languages</b></td><td>JavaScript · Python · SQL · Java · C++</td></tr>
+  <tr><td><b>Frontend and mobile</b></td><td>React · Next.js · Tailwind CSS · Redux Toolkit · React Native · Expo</td></tr>
+  <tr><td><b>Backend and data</b></td><td>Node.js · Express · FastAPI · PostgreSQL · MongoDB · MySQL</td></tr>
+  <tr><td><b>AI</b></td><td>LangGraph · RAG · ChromaDB · PyTorch · Hugging Face · Whisper</td></tr>
+  <tr><td><b>Tools</b></td><td>Git · Docker · pytest · Postman · Vercel · Netlify</td></tr>
+</table>
 
 ## Research
 
