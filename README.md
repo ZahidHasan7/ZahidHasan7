@@ -1,42 +1,46 @@
 # M. M. Zahid Hasan
 
-**Software engineer and prospective Master's / PhD student in NeuroAI, NLP and machine learning.**
+**Software engineer building full-stack products and AI systems. I also research how to make AI reliable.**
 
-I build AI systems, and the tests that show whether they can be trusted. My work runs from LLM applications and full-stack products to research on hallucination, machine unlearning and neural decoding.
+I work across React front ends, Node.js and Python APIs, mobile apps and LLM pipelines. My projects handle the awkward cases too: an emergency app that still works when its LLM is unreachable, and a research assistant that declines when its sources don't support an answer.
 
-[Academic site](https://zahid7-academic.netlify.app) &nbsp;|&nbsp; [AI engineering portfolio](https://zahidhasan7.netlify.app) &nbsp;|&nbsp; [CV (PDF)](https://zahid7-academic.netlify.app/resume.pdf) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/zahid-hasan-0175b7238) &nbsp;|&nbsp; [Email](mailto:m.m.zahidhasan7@gmail.com)
+[AI engineering portfolio](https://zahidhasan7.netlify.app) &nbsp;|&nbsp; [Full-stack portfolio](https://zahid7.netlify.app) &nbsp;|&nbsp; [Academic site](https://zahid7-academic.netlify.app) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/zahid-hasan-0175b7238) &nbsp;|&nbsp; [Email](mailto:m.m.zahidhasan7@gmail.com)
 
-- **Now:** applying to research-focused Master's and PhD programs, and building a leakage-guarded EEG decoder benchmark
-- **Background:** B.Sc. (Eng.) in Software Engineering, SUST, Bangladesh, 2026
-- **Industry:** software engineer intern at ShellBeeHaken (Dec 2025 – May 2026), on Bangla–English speech AI and web and mobile products
-- **Recognition:** Best Paper Award, ML & AI category, LURS 3rd Student Research Conference, 2026
+## Experience
 
-## Research
+**Software Engineer Intern, ShellBeeHaken Ltd., Dhaka** (Dec 2025 – May 2026)
 
-| Project | What it does |
-| --- | --- |
-| [EEG Decoder Benchmark](https://github.com/ZahidHasan7/EEG-Decoder-Benchmark) | Compares three motor-imagery decoders within sessions and on unseen people, and stops if data leaks between train and test. Code and tests are in place; real-data runs are next. |
-| [SCoT for Text-to-SQL](https://github.com/ZahidHasan7/Text_to_SQL) | Two-person undergraduate thesis. A seven-stage LLM pipeline that turns questions into SQL, compared with four other prompting methods on four models over Spider's 1,034 dev questions. |
-| [arXiv Research Agent](https://github.com/ZahidHasan7/The-arXiv-Research-Agent) | Answers questions from arXiv papers, checks every citation after writing, and declines when the sources don't support an answer. |
-| [Banglish speech R&D](https://github.com/ZahidHasan7/R-D) | Speech recognition benchmarking and text-to-speech for people who mix Bangla and English mid-sentence. |
+- Built REST APIs and responsive interfaces with React, Next.js, Node.js and MongoDB
+- Built mobile features with React Native and Expo, including a [shopping app](https://github.com/zahidSBH/E-Commerce-App) with Google sign-in, checkout and push notifications
+- Built a [benchmarking harness and text normaliser](https://github.com/ZahidHasan7/R-D) for a Bangla–English voice agent
+- Tested the KoritKarmo platform and reported 31 bugs across its user, agency and member portals
 
-**Papers**
+**B.Sc. (Eng.) in Software Engineering**, Shahjalal University of Science and Technology (SUST), 2026
 
-- *From Forgetting to Factuality: Formalizing the Unlearning–Hallucination Interaction in Large Language Models.* Lead author. Presented at LURS 2026, Best Paper Award (ML & AI).
-- *BanLegit-Cite: A Benchmark for Legal Citation Reliability in Bangladeshi Law.* Co-author. Submitted to the Northern European Journal of Language Technology.
-
-[Research interests and open questions](https://zahid7-academic.netlify.app/research/)
-
-## Software
+## Featured projects
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [RoadGuardian AI](https://github.com/ZahidHasan7/RoadGaurdian-AI-) ([live](https://road-guardian-chi.vercel.app/), [video](https://youtu.be/C4Conw7FjcM)) | Multi-agent emergency coordinator that keeps working with simple rules when the LLM is unreachable | FastAPI, LangGraph, React |
-| [PsyCare](https://github.com/ZahidHasan7/Psycare) | Team-built telehealth platform with appointments, video consultations and payments | React, Express, MongoDB |
+| [RoadGuardian AI](https://github.com/ZahidHasan7/RoadGaurdian-AI-) ([live](https://road-guardian-chi.vercel.app/), [video](https://youtu.be/C4Conw7FjcM)) | Multi-agent emergency coordinator with first-aid guidance, live updates and simple rules as a backup when the LLM is unreachable | FastAPI, LangGraph, React, WebSockets |
+| [arXiv Research Agent](https://github.com/ZahidHasan7/The-arXiv-Research-Agent) | Answers questions from arXiv papers, checks every citation and declines when the evidence is missing. Has unit tests and a one-command Docker setup | FastAPI, ChromaDB, Gemini, Docker |
+| [PsyCare](https://github.com/ZahidHasan7/Psycare) | Team-built telehealth platform. I built sign-in for doctors and patients, appointments, stories and comments, and the payment result screens | React, Express, MongoDB, Socket.io |
 | [MessEase](https://github.com/ZahidHasan7/MessEase-A_mess_management_system) ([live](https://mess-easy.vercel.app/)) | Hostel meal, expense and settlement management with role-based access | React, Node.js, MongoDB |
 
-## Tools I use
+## Tech stack
 
-- **AI and research:** Python, PyTorch, Hugging Face, scikit-learn, LangGraph, RAG, Whisper, MOABB
-- **Software:** JavaScript, React, Next.js, React Native, Node.js, FastAPI, PostgreSQL, MongoDB
-- **Workflow:** Git, Docker, pytest, Jupyter, LaTeX
+- **Languages:** JavaScript, Python, SQL, Java, C++
+- **Frontend and mobile:** React, Next.js, Tailwind CSS, Redux Toolkit, React Native, Expo
+- **Backend and data:** Node.js, Express, FastAPI, PostgreSQL, MongoDB, MySQL
+- **AI:** LangGraph, RAG, ChromaDB, PyTorch, Hugging Face, Whisper
+- **Tools:** Git, Docker, pytest, Postman, Vercel, Netlify
+
+## Research
+
+I'm applying to Master's and PhD programs in NeuroAI, NLP and reliable machine learning.
+
+- **Best Paper Award (ML & AI), LURS 2026:** *From Forgetting to Factuality*, on how machine unlearning affects hallucination in language models. Lead author.
+- **[EEG Decoder Benchmark](https://github.com/ZahidHasan7/EEG-Decoder-Benchmark):** compares brain-signal decoders on unseen people and stops if data leaks between train and test. Code and tests are in place; real-data runs are next.
+- **[Text-to-SQL thesis](https://github.com/ZahidHasan7/Text_to_SQL):** five prompting methods compared on four LLMs. Two-person undergraduate thesis.
+- **BanLegit-Cite:** a benchmark for legal citation reliability in Bangladeshi law. Co-author, submitted to NEJLT.
+
+[More about my research](https://zahid7-academic.netlify.app/research/)
