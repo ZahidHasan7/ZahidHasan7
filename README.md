@@ -16,7 +16,7 @@ I build AI systems, and the tests that show whether they can be trusted. My work
 | Project | What it does |
 | --- | --- |
 | [EEG Decoder Benchmark](https://github.com/ZahidHasan7/EEG-Decoder-Benchmark) | Compares three motor-imagery decoders within sessions and on unseen people, and stops if data leaks between train and test. Code and tests are in place; real-data runs are next. |
-| [SCoT for Text-to-SQL](https://github.com/ZahidHasan7/Text_to_SQL) | Two-person undergraduate thesis. A seven-stage LLM pipeline that reached 84.33% execution accuracy against 75.17% for the best baseline (Gemini 2.5 Pro, 600 Spider dev questions). |
+| [SCoT for Text-to-SQL](https://github.com/ZahidHasan7/Text_to_SQL) | Two-person undergraduate thesis. A seven-stage LLM pipeline that turns questions into SQL, compared with four other prompting methods on four models over Spider's 1,034 dev questions. |
 | [arXiv Research Agent](https://github.com/ZahidHasan7/The-arXiv-Research-Agent) | Answers questions from arXiv papers, checks every citation after writing, and declines when the sources don't support an answer. |
 | [Banglish speech R&D](https://github.com/ZahidHasan7/R-D) | Speech recognition benchmarking and text-to-speech for people who mix Bangla and English mid-sentence. |
 
