@@ -1,31 +1,42 @@
-<!--
-Hello, M. M. Zahid Hasan!
+# M. M. Zahid Hasan
 
-Welcome to your new GitHub Profile README. This is a great way to showcase your skills and projects.
-To make this profile truly yours, you'll need to do a few things:
+**Software engineer and prospective Master's / PhD student in NeuroAI, NLP and machine learning.**
 
-Replace YOUR-USERNAME: Find all instances of YOUR-USERNAME in this file and replace it with your actual GitHub username. This is crucial for the visitor badge, contribution snake, and stats cards to work correctly.
+I build AI systems, and the tests that show whether they can be trusted. My work runs from LLM applications and full-stack products to research on hallucination, machine unlearning and neural decoding.
 
-Update Links: Replace placeholder links like https://linkedin.com/in/your-linkedin-profile and https://your-portfolio-website.com with your actual URLs.
+[Academic site](https://zahid7-academic.netlify.app) &nbsp;|&nbsp; [AI engineering portfolio](https://zahidhasan7.netlify.app) &nbsp;|&nbsp; [CV (PDF)](https://zahid7-academic.netlify.app/resume.pdf) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/zahid-hasan-0175b7238) &nbsp;|&nbsp; [Email](mailto:m.m.zahidhasan7@gmail.com)
 
-Customize Content: Feel free to change the text in the "About Me" section to better reflect what you're currently working on and learning.
+- **Now:** applying to research-focused Master's and PhD programs, and building a leakage-guarded EEG decoder benchmark
+- **Background:** B.Sc. (Eng.) in Software Engineering, SUST, Bangladesh, 2026
+- **Industry:** software engineer intern at ShellBeeHaken (Dec 2025 – May 2026), on Bangla–English speech AI and web and mobile products
+- **Recognition:** Best Paper Award, ML & AI category, LURS 3rd Student Research Conference, 2026
 
-Happy coding!
--->
+## Research
 
-<!-- Visitor Badge -->
+| Project | What it does |
+| --- | --- |
+| [EEG Decoder Benchmark](https://github.com/ZahidHasan7/EEG-Decoder-Benchmark) | Compares three motor-imagery decoders within sessions and on unseen people, and stops if data leaks between train and test. Code and tests are in place; real-data runs are next. |
+| [SCoT for Text-to-SQL](https://github.com/ZahidHasan7/Text_to_SQL) | Two-person undergraduate thesis. A seven-stage LLM pipeline that reached 84.33% execution accuracy against 75.17% for the best baseline (Gemini 2.5 Pro, 600 Spider dev questions). |
+| [arXiv Research Agent](https://github.com/ZahidHasan7/The-arXiv-Research-Agent) | Answers questions from arXiv papers, checks every citation after writing, and declines when the sources don't support an answer. |
+| [Banglish speech R&D](https://github.com/ZahidHasan7/R-D) | Speech recognition benchmarking and text-to-speech for people who mix Bangla and English mid-sentence. |
 
+**Papers**
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ZahidHasan7&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ZahidHasan7&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ZahidHasan7&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+- *From Forgetting to Factuality: Formalizing the Unlearning–Hallucination Interaction in Large Language Models.* Lead author. Presented at LURS 2026, Best Paper Award (ML & AI).
+- *BanLegit-Cite: A Benchmark for Legal Citation Reliability in Bangladeshi Law.* Co-author. Submitted to the Northern European Journal of Language Technology.
 
----
-[![](https://visitcount.itsvg.in/api?id=ZahidHasan7&icon=0&color=0)](https://visitcount.itsvg.in)
+[Research interests and open questions](https://zahid7-academic.netlify.app/research/)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Software
 
- 
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [RoadGuardian AI](https://github.com/ZahidHasan7/RoadGaurdian-AI-) ([live](https://road-guardian-chi.vercel.app/), [video](https://youtu.be/C4Conw7FjcM)) | Multi-agent emergency coordinator that keeps working with simple rules when the LLM is unreachable | FastAPI, LangGraph, React |
+| [PsyCare](https://github.com/ZahidHasan7/Psycare) | Team-built telehealth platform with appointments, video consultations and payments | React, Express, MongoDB |
+| [MessEase](https://github.com/ZahidHasan7/MessEase-A_mess_management_system) ([live](https://mess-easy.vercel.app/)) | Hostel meal, expense and settlement management with role-based access | React, Node.js, MongoDB |
+
+## Tools I use
+
+- **AI and research:** Python, PyTorch, Hugging Face, scikit-learn, LangGraph, RAG, Whisper, MOABB
+- **Software:** JavaScript, React, Next.js, React Native, Node.js, FastAPI, PostgreSQL, MongoDB
+- **Workflow:** Git, Docker, pytest, Jupyter, LaTeX
